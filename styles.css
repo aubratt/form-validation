@@ -1,3 +1,93 @@
+:root {
+  --clr-primary-a0: white;
+
+  --clr-surface-a0: #212121;
+  --clr-surface-a10: #313131;
+
+  --clr-success-a0: #22946e;
+  --clr-success-a10: #47d5a6;
+  --clr-success-a20: #9ae8ce;
+
+  --clr-danger-a0: #9c2121;
+  --clr-danger-a10: #d94a4a;
+  --clr-danger-a20: #eb9e9e;
+}
+
 body {
-  background-color: #212121;
+  display: flex;
+  justify-content: center;
+
+  background-color: var(--clr-surface-a0);
+  color: var(--clr-primary-a0);
+  font-family: sans-serif;
+  margin: 0;
+}
+
+h1 {
+  justify-self: center;
+
+  margin: 0;
+}
+
+.form-container {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+
+  background-color: var(--clr-surface-a10);
+  border-radius: 16px;
+  padding: 16px 24px 0;
+}
+
+.input-container {
+  display: flex;
+  flex-direction: column;
+}
+
+input {
+  all: unset;
+}
+
+select {
+  border: none;
+  box-shadow: none;
+  outline: none;
+}
+
+input,
+select {
+  color: var(--clr-surface-a0);
+  font-size: 14px;
+  padding: 4px 6px;
+}
+
+input:invalid,
+select:invalid {
+  background-color: var(--clr-danger-a20);
+  border: 2px solid var(--clr-danger-a10);
+}
+
+input:valid,
+select:valid {
+  background-color: var(--clr-success-a20);
+  border: 2px solid var(--clr-success-a10);
+}
+
+select option {
+  background-color: var(--clr-primary-a0);
+}
+
+p {
+  color: var(--clr-danger-a20);
+  font-size: 13px;
+  margin: 4px 0 0;
+}
+
+button {
+  align-self: center;
+  cursor: pointer;
+}
+
+.submit-text {
+  align-self: center;
 }

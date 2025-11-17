@@ -6,5 +6,52 @@
     <title>Form Validation</title>
     <link rel="stylesheet" href="styles.css" />
   </head>
-  <body></body>
+  <body>
+    <form novalidate>
+      <h1>Form Validation</h1>
+      <div class="form-container">
+        <div class="input-container">
+          <label for="email">Email</label>
+          <input type="email" id="email" required />
+          <p class="email-text"></p>
+        </div>
+        <div class="input-container">
+          <label for="country">Country</label>
+          <select name="country" id="country" required>
+            <option value="" disabled selected hidden>Select country...</option>
+            <option value="au">Australia</option>
+            <option value="br">Brazil</option>
+            <option value="de">Germany</option>
+            <option value="jp">Japan</option>
+            <option value="za">South Africa</option>
+            <option value="us">United States</option>
+          </select>
+          <p class="country-text"></p>
+        </div>
+        <div class="input-container">
+          <label for="postal-code">Postal Code</label>
+          <input type="text" id="postal-code" required />
+          <p class="postal-code-text"></p>
+        </div>
+        <div class="input-container">
+          <label for="password">Password</label>
+          <input type="password" id="password" minlength="8" required />
+          <p class="password-text"></p>
+        </div>
+        <div class="input-container">
+          <label for="confirm-password">Confirm Password</label>
+          <input type="password" id="confirm-password" required />
+          <p class="confirm-password-text"></p>
+        </div>
+        <button type="submit">Submit</button>
+        <p class="submit-text"></p>
+      </div>
+      <!-- email -->
+      <!-- country -->
+      <!-- postal code -->
+      <!-- password -->
+      <!-- password confirmation -->
+    </form>
+    <script src="script.js"></script>
+  </body>
 </html>
